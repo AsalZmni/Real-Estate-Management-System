@@ -1,0 +1,6 @@
+D:\AmlakKoosar\AmlakKoosar\DataLayer\bin\Debug\DataLayer.dll
+D:\AmlakKoosar\AmlakKoosar\DataLayer\bin\Debug\DataLayer.pdb
+D:\AmlakKoosar\AmlakKoosar\DataLayer\obj\Debug\DataLayer.csproj.AssemblyReference.cache
+D:\AmlakKoosar\AmlakKoosar\DataLayer\obj\Debug\DataLayer.csproj.CoreCompileInputs.cache
+D:\AmlakKoosar\AmlakKoosar\DataLayer\obj\Debug\DataLayer.dll
+D:\AmlakKoosar\AmlakKoosar\DataLayer\obj\Debug\DataLayer.pdb
